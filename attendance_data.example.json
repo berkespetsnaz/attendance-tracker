@@ -1,0 +1,14 @@
+{
+  "Course 101": {
+    "absences": 0,
+    "last_updated": "2026-01-15 10:30:00"
+  },
+  "Math 201": {
+    "absences": 1,
+    "last_updated": "2026-01-20 14:15:00"
+  },
+  "Physics 301": {
+    "absences": 0,
+    "last_updated": "2026-01-18 09:00:00"
+  }
+}

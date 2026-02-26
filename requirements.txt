@@ -1,0 +1,5 @@
+# No external dependencies required
+# This application only uses tkinter, which is included with Python
+
+# For building executable (optional):
+# pyinstaller>=5.0

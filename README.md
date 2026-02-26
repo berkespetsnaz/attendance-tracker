@@ -1,0 +1,1 @@
+pip install all the requirements and youre good to go. it will also create a desktop shortcut for you.
